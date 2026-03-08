@@ -1,0 +1,165 @@
+body{
+margin:0;
+background:black;
+color:white;
+font-family:Arial;
+}
+
+.header{
+height:100vh;
+background-image:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),url("background.jpg");
+background-size:cover;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+padding:20px 60px;
+}
+
+.logo{
+width:140px;
+}
+
+.right{
+display:flex;
+gap:10px;
+}
+
+.lang{
+padding:6px;
+background:black;
+color:white;
+border:1px solid white;
+}
+
+.signin{
+background:red;
+color:white;
+border:none;
+padding:8px 15px;
+}
+
+.hero{
+text-align:center;
+margin-top:150px;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.email-box{
+margin-top:20px;
+}
+
+.email-box input{
+padding:12px;
+width:250px;
+}
+
+.email-box button{
+padding:12px 20px;
+background:red;
+border:none;
+color:white;
+}
+
+
+/* reasons */
+
+.reasons{
+padding:60px;
+border-top:6px solid #333;
+}
+
+.cards{
+display:flex;
+gap:20px;
+margin-top:30px;
+}
+
+.card{
+background:#222;
+padding:20px;
+width:250px;
+border-radius:8px;
+}
+
+
+/* faq */
+
+.faq{
+padding:60px;
+border-top:6px solid #333;
+text-align:center;
+}
+
+.question{
+background:#333;
+margin:10px auto;
+padding:20px;
+width:60%;
+}
+
+
+/* footer */
+
+.footer{
+border-top:6px solid #333;
+padding:40px;
+text-align:center;
+}
+
+.links a{
+display:block;
+color:#aaa;
+text-decoration:none;
+margin:5px;
+}
+/* smooth animation for everything */
+
+*{
+transition:0.3s;
+}
+
+
+/* sign in button hover */
+
+.signin:hover{
+background:#ff1e1e;
+cursor:pointer;
+}
+
+
+/* get started button hover */
+
+.email-box button:hover{
+background:#ff1e1e;
+cursor:pointer;
+}
+
+
+/* card hover effect */
+
+.card:hover{
+transform:scale(1.05);
+background:#333;
+cursor:pointer;
+}
+
+
+/* FAQ hover effect */
+
+.question:hover{
+background:#444;
+cursor:pointer;
+}
+
+
+/* input focus effect */
+
+.email-box input:focus{
+outline:none;
+border:2px solid red;
+}
